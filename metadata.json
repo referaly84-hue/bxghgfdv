@@ -1,0 +1,6 @@
+{
+  "name": "TG Bot Inspector — Админка привязок Telegram-бота",
+  "description": "Диагностика и отвязка Telegram-бота от сторонних конструкторов (PuzzleBot, ManyBot, Salebot и др.), очистка webhook, команд и профиля.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
